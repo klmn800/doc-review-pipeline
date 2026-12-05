@@ -1,23 +1,13 @@
 # doc-review-pipeline — Project Status
 
-## At a glance
+## Wake-up brief
 
-*Updated 2026-10-25 (first written by the portfolio level when the repo was cloned into
-`sandbox_projects`; this project's sessions own it from here)*
+*Updated 2026-12-05*
 
-### Current state
-**Parked (Ben, 2026-10-25).** An early prototype, kept as a reference for when this work
-resumes, not as a base to extend as-is. It batch-reviews Word documents (or `.msg`/`.eml`
-emails with `.docx` attachments) with Claude against editable prompts and writes results and
-cost to an Excel tracker. The original plan was Power Automate with a Copilot step; there's no
-Copilot at work, and no approved endpoint for a Claude step either, so it stalled. It predates
-Ben's current standards. Not installed or run on this laptop.
-
-### Blockers
-None.
-
-### Next
-Nothing until the EOHHS sandbox is understood (`shared-knowledge/eohhs-sandbox`); then it's on
-Ben's queue. When it resumes, the first step is to review it against the current standards and
-decide what to keep (prompt-file design, email parsing and the tracker's lock fallback look
-reusable) and what to redo.
+**What it is:** an early prototype that batch-reviews Word documents (or `.msg`/`.eml` emails with `.docx` attachments) with Claude against editable prompt files, and writes results and cost per document to an Excel tracker.
+**Who asked and why:** not recorded. The README says it began as an internal tool for a peer review workflow, to triage policy drafts missing implementation steps.
+**Decisions:**
+- Original plan was Power Automate with a Copilot step (dropped: no Copilot at work, and no approved endpoint for a Claude step either).
+- Parked as a reference, not a base to extend as-is (Ben, 2026-10-25; it predates his current standards).
+**Where it stopped:** parked. Not installed or run on this laptop. Prompt-file design, email parsing and the tracker's lock fallback look reusable; the rest likely gets redone.
+**To restart:** read `pipeline.py` against `~/.claude/standards/SOLUTIONS_LAB_STYLE_GUIDE.md` and list what to keep and what to redo.
