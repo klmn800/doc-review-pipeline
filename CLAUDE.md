@@ -1,11 +1,11 @@
 # CLAUDE.md — doc-review-pipeline
 
-A configurable batch document reviewer powered by Claude. The portfolio `CLAUDE.md` and
-`../PORTFOLIO_STANDARD.md` also apply (they load in every session under `sandbox_projects`).
+A configurable batch document reviewer powered by Claude. The sandbox `CLAUDE.md` (it loads
+in every session under `sandbox_projects`) and the suite core also apply.
 
 ## Read first
 
-- `PROJECT.md`: status block, decisions, open questions.
+- `PROJECT.md`: the wake-up brief, decisions, open questions.
 - `README.md`: what the tool does, how it's configured and run.
 
 ## Rules
